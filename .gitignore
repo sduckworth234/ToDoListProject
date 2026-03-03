@@ -1,0 +1,8 @@
+tasks-data.js
+tasks.json
+__pycache__/
+*.pyc
+server.py
+app.js
+SESSION_NOTES.md
+SETUP.md
